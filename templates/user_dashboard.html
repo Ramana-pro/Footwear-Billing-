@@ -1,0 +1,9 @@
+<h2>Welcome {{ shop }}</h2>
+<h3>Your Shop Data:</h3>
+<ul>
+    {% for item in data %}
+        <li>{{ item.item }} - {{ item.value }}</li>
+    {% endfor %}
+</ul>
+<a href="{{ url_for('logout') }}">Logout</a>
+
